@@ -846,3 +846,51 @@ form.lead-magnet-form {
   .freebie-strip-inner { flex-direction: column; align-items: stretch; }
   .freebie-strip-inner a.btn { width: 100%; margin-top: 12px; }
 }
+
+/* ---------- ICF credential additions ---------- */
+.credential-line {
+  margin: 22px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+  letter-spacing: 0.01em;
+}
+.coach-title-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0 0 18px;
+}
+.coach-title-row p { margin: 0; font-weight: 600; color: var(--ink-soft); }
+.acc-badge { width: 84px; height: 84px; flex: 0 0 auto; display: block; }
+.acc-badge img { width: 100%; height: 100%; display: block; }
+.acc-badge-sm { width: 64px; height: 64px; }
+.credential-section { background: var(--paper-alt); }
+.credential-inner { max-width: 760px; margin: 0 auto; }
+.credential-tagline {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--teal);
+  font-size: 1.15rem;
+}
+.credential-list { padding-left: 20px; }
+.credential-list li { margin-bottom: 10px; }
+.credential-close {
+  margin-top: 28px;
+  padding-left: 20px;
+  border-left: 3px solid var(--gold);
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  color: var(--teal);
+}
+.credential-link { display: flex; align-items: center; gap: 16px; margin-top: 28px; }
+.credential-link p { margin: 0; font-size: 14px; }
+.sub-differ { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+.sub-differ h3 { margin-top: 0; }
+.facilitator-attribution { font-size: 14px; font-style: italic; color: var(--ink-soft); }
+.footer-credential { display: flex; align-items: center; gap: 12px; margin-top: 20px; }
+.footer-credential a { display: block; width: 56px; height: 56px; flex: 0 0 auto; }
+.footer-credential img { width: 100%; height: 100%; display: block; }
+.site-footer .footer-credential p { margin: 0; max-width: 28ch; font-size: 13px; }
+@media (max-width: 640px) {
+  .acc-badge { width: 72px; height: 72px; }
+}
